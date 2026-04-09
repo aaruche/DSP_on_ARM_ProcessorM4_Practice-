@@ -1,0 +1,19 @@
+# Ignore the giant Eclipse/STM32CubeIDE workspace folder
+.metadata/
+.recommenders/
+RemoteSystemsTempFiles/
+
+# Ignore build folders inside any project
+**/Debug/
+**/Release/
+
+# Ignore compiled binary files
+*.elf
+*.bin
+*.o
+*.su
+*.map
+
+# Keep the project config files (optional but helpful)
+!*.project
+!*.cproject
